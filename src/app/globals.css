@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0f49bd;
+  --color-background-light: #f6f6f8;
+  --color-background-dark: #101622;
+  --font-display: var(--font-inter);
+}
+
+@layer base {
+  body {
+    @apply bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100;
+  }
+}
